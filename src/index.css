@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AREWA Trading Academy Custom Styles */
+@layer base {
+  :root {
+    --arewa-green: #22c55e;
+    --arewa-red: #ef4444;
+    --arewa-dark: #111827;
+  }
+}
+
+@layer components {
+  /* Brand gradient backgrounds */
+  .bg-arewa-gradient {
+    @apply bg-gradient-to-r from-primary-600 to-primary-500;
+  }
+  
+  .bg-arewa-gradient-accent {
+    @apply bg-gradient-to-r from-accent-500 to-primary-500;
+  }
+  
+  .bg-arewa-hero {
+    @apply bg-gradient-to-br from-primary-600 via-primary-500 to-accent-500;
+  }
+  
+  /* Button styles */
+  .btn-arewa-primary {
+    @apply bg-primary-500 hover:bg-primary-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-arewa-secondary {
+    @apply bg-accent-500 hover:bg-accent-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-arewa-outline {
+    @apply border-2 border-primary-500 text-primary-500 hover:bg-primary-500 hover:text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200;
+  }
+  
+  /* Card styles */
+  .card-arewa {
+    @apply bg-white rounded-lg shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-200;
+  }
+  
+  /* Focus styles */
+  .focus-arewa {
+    @apply focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
+  }
+}
